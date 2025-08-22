@@ -50,3 +50,29 @@ console.log(a == b);  // false
 
 #### }
 
+
+
+
+
+
+
+
+
+#### **5)if ( marks.length === 0 ){**
+
+####             **return {**
+
+####                 **finalScore:0 ,**
+
+####             **pass:0,**
+
+####             **fail:0**
+
+####             **}**
+
+####           **}**
+
+**when array length is 0 and it will return NaN...Vut the question required to get this specific result..so this special if condition is created just to get only this output**
+
+
+
